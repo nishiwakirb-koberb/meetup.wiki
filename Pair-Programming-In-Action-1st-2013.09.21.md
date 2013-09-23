@@ -1,0 +1,37 @@
+## 概要
+* 日時: 2013/09/21 (Sat) 12:30-18:30
+* 場所: [小野市うるおい交流館エクラ](http://www.eclat-hall.com/)
+* 告知: http://nishiwaki-higashinadarb.doorkeeper.jp/events/5734
+* お題: [Codebreaker](https://github.com/diophore/book-rspec-codebreaker/blob/master/features/codebreaker_submits_guess.feature)
+* 書いたコード: [Codebreaker at GitHub](https://github.com/nishiwaki-higashinadarb/pair-programming-in-action/tree/master/20130921/code_breaker)
+* 写真: [Facebook Album](https://www.facebook.com/media/set/?set=a.731458660213490.1073741829.641498782542812&type=1)
+
+## 各自テーマ・成果報告など
+
+### 伊藤淳一([@jnchito](https://twitter.com/jnchito))
+
+#### 参考にしたWebサイトや書籍
+- https://github.com/JunichiIto/vending_machine
+ - 非RailsプロジェクトでのRSpecの使い方などを振り返った
+
+#### 参加レポート
+- (Coming soon)
+
+#### 感想等
+- Codebreakerは思ったよりも奥が深く(=時間がかかり)、ロジックを考えるよい勉強になった。
+- 自分のペアも含めて、各ペアともよい感じでコードを書いていた。
+ - 途中でペアが交代できればよかったが、時間がかかってしまったので仕方がない。
+- 電車が1時間に一本だったが、遅刻者が出なくてよかった。
+- 会場のエクラは外の芝生も含めて非常によい環境。公共交通機関の問題さえなければ文句なしなんだけど。
+- これはこれでRubyのコードを書く上で非常によい勉強になるので、今後も続けたい。
+
+***
+↓以下テンプレ
+
+### 名前([@twitter](https://twitter.com/))
+
+#### 参考にしたWebサイトや書籍
+
+#### 参加レポート
+
+#### 感想等
