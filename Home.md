@@ -1,6 +1,9 @@
 ## もくもく会 FAQ
 - [[mokumokukai-faq]]
 
+## ペアプログラミング In Action 活動記録
+- [[Pair Programming In Action 1st 2013.09.21]]
+
 ## 西脇.rb & 東灘.rb 合同もくもく会 活動記録
 
 - [[6th 2013.08.17]]
