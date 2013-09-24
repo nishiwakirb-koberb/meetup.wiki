@@ -16,6 +16,7 @@
 
 #### 参加レポート
 - (Coming soon)
+- [Rubyで複数の変数に別々の値を代入するイディオム](http://qiita.com/jnchito/items/51baa4d1ebfc15326fe0)
 
 #### 感想等
 - Codebreakerは思ったよりも奥が深く(=時間がかかり)、ロジックを考えるよい勉強になった。
