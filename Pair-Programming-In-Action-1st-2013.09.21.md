@@ -15,7 +15,7 @@
  - 非RailsプロジェクトでのRSpecの使い方などを振り返った
 
 #### 参加レポート
-- (Coming soon)
+- http://blog.jnito.com/entry/2013/09/28/071401
 - [Rubyで複数の変数に別々の値を代入するイディオム](http://qiita.com/jnchito/items/51baa4d1ebfc15326fe0)
 
 #### 感想等
