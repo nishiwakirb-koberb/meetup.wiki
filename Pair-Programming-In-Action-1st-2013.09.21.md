@@ -69,7 +69,6 @@
 - Arrayの取り扱いについて今までより詳しくなった！
 
 ***
-↓以下テンプレ
 
 ### マイケル([@maikeruhorando](https://twitter.com/maikeruhorando))
 
