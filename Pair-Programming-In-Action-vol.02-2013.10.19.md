@@ -1,0 +1,40 @@
+## 概要
+* 日時: 2013/10/19 (Sat) 13:00-19:00
+* 場所: [神戸カフーツ](http://cahootz.jp/)
+* 告知: http://nishiwaki-higashinadarb.doorkeeper.jp/events/6514
+* お題: [ゆっくり座りたい](http://nabetani.sakura.ne.jp/hena/ord7selectchair/)
+* 書いたコード: [20131019 - GitHub](https://github.com/nishiwaki-higashinadarb/pair-programming-in-action/tree/master/20131019)
+* 写真: [Facebook Album](https://www.facebook.com/media/set/?set=a.749895151703174.1073741831.641498782542812&type=1)
+
+## 各自成果報告、感想など
+
+### 伊藤淳一([@jnchito](https://twitter.com/jnchito))
+
+#### 参考にしたWebサイトや書籍
+- https://github.com/nishiwaki-higashinadarb/pair-programming-in-action/commit/a7d0f3c57e67bd90b62af737f3904e1fd80ec55d
+ - 非RailsプロジェクトでのRSpecの使い方などを振り返った
+
+#### 参加レポート
+- (Coming Soon)
+
+
+#### 自作のリファクタリングしまくりバージョン
+- [seeting_plan.rb - GitHub](https://github.com/nishiwaki-higashinadarb/pair-programming-in-action/blob/master/20131019/ito/app/seating_plan.rb)
+
+#### 感想等
+- 前回のCodeBreakerよりも難しかったのは予想外だった。でも最終的にはほぼ完成したので良かった。
+- 中学2年生の宮崎くんとペアプロしたのはとても新鮮だった。中2とは思えないぐらいしっかりしてたので、将来が楽しみ。
+- 初参加の人やRuby初心者の人がやや多かったので開催前は少し不安だったが、今回も結局大成功だったと思う。
+ - 経験の多い、少ないよりも、モチベーションの高い人が集まることの方が勉強会にとって重要そう。
+- 懇親会でRuby Warriorをみんなで解いたりできて、懇親会でもコード書くのって結構面白いな～と思った。
+
+***
+↓以下テンプレ
+
+### 名前([@twitter](https://twitter.com/))
+
+#### 参考にしたWebサイトや書籍
+
+#### 参加レポート
+
+#### 感想等
