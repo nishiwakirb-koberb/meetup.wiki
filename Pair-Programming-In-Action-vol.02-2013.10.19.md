@@ -95,6 +95,21 @@
   - 今回の様にペアでコードを書くのも面白いですが、一緒にgemか何かの既存のコードを読むというような勉強会もあっても面白いのではないかと思いました。そういう勉強会のスタイルってあるのでしょうか？？
 
 ***
+### 寺田 大輔([@aq2bq](https://twitter.com/aq2bq))
+
+#### 参考にしたWebサイトや書籍
+インクリメンタルサーチ付きRubyリファレンス  
+[http://miyamae.github.io/rubydoc-ja/2.0.0/#!/doc/index.html](http://miyamae.github.io/rubydoc-ja/2.0.0/#!/doc/index.html)
+
+#### 参加レポート
+- [http://dev.yukashikado.co.jp/post/65211497655/rb-rb-in-action-vol-2](http://dev.yukashikado.co.jp/post/65211497655/rb-rb-in-action-vol-2)
+    
+#### 感想等
+- 今回の問題は良い難易度といろんな実装が見られたので楽しかった。
+- たくさん教訓が得られたので次回に活かしたい。
+- その場でそのまま懇親会は時間も節約できて良かった。
+
+***
 ↓以下テンプレ
 
 ### 名前([@twitter](https://twitter.com/))
