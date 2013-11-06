@@ -70,9 +70,8 @@
 
 #### 参考にしたWebサイトや書籍
 
-#### 参加レポート
-準備中
-:construction_worker:
+#### 参加レポート（英語）
+http://maikeru.github.io/blog/2013/10/27/pair-programming-experiences/
 
 #### 感想等
  - 二人で少し暴走して、やり直したが、一人だったら、長い間詰まっていたと思います。
