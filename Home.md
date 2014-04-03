@@ -2,7 +2,9 @@
 - [[mokumokukai-faq]]
 
 ## 西脇.rb & 東灘.rb 活動記録
-
+- [[Programming Dojo 2014.4.5]]
+- [[Code Reading 2014.1.25]]
+- [[8th 2014.2.23]]
 - [[7th 2013.11.23]]
 - [[Pair Programming In Action vol.02 2013.10.19]]
 - [[Pair Programming In Action 1st 2013.09.21]]
