@@ -5,6 +5,9 @@
 
 ## 持ち寄った問題
 
+* 元の計算式を復元するプログラムをつくれ !!
+http://twitpic.com/2xzjbz/full
+
 * 数当てゲーム その２(Hit&Blow)
 http://vipprog.net/wiki/exercise.html#ffeaab60
 
