@@ -5,6 +5,7 @@ dojo
 * 場所: [カナディアン アカデミー](http://www.canacad.ac.jp/)
 * 告知: http://nishiwaki-higashinadarb.doorkeeper.jp/events/10097
 * お題: [相思相愛のカップルを作成](https://www.evernote.com/shard/s302/sh/81bf8429-c95e-43fb-aa75-b1e9aab4d162/aebadd79d04aed237beae278b58893c1) ※例題を解くところまで
+* MVP賞: 伊藤さん
 * 写真: (Coming soon)
 
 ## 持ち寄った問題
