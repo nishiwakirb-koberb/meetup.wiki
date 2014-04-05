@@ -5,6 +5,9 @@
 
 ## 持ち寄った問題
 
+* ボーリングのスコア計算
+http://vipprog.net/wiki/exercise.html#x0c80604
+
 * 元の計算式を復元するプログラムをつくれ !!  
 http://twitpic.com/2xzjbz/full
 
