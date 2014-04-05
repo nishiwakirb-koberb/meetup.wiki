@@ -1,27 +1,56 @@
+dojo
+
 ## 概要
 * 日時: 2014/4/5 (Sat) 12:00-18:00
 * 場所: [カナディアン アカデミー](http://www.canacad.ac.jp/)
 * 告知: http://nishiwaki-higashinadarb.doorkeeper.jp/events/10097
+* お題: [相思相愛のカップルを作成](https://www.evernote.com/shard/s302/sh/81bf8429-c95e-43fb-aa75-b1e9aab4d162/aebadd79d04aed237beae278b58893c1) ※例題を解くところまで
+* 写真: (Coming soon)
 
 ## 持ち寄った問題
 
-* ボーリングのスコア計算  
-http://vipprog.net/wiki/exercise.html#x0c80604
+* [ボーリングのスコア計算](http://vipprog.net/wiki/exercise.html#x0c80604)
+* [元の計算式を復元するプログラムをつくれ !!](http://twitpic.com/2xzjbz/full)
+* [数当てゲーム その２(Hit&Blow)](http://vipprog.net/wiki/exercise.html#ffeaab60)
+* [Intersection of Rectangles](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=0059)
+* [10 x 10の迷路を解く](http://vipprog.net/wiki/exercise.html#d4135691)
+* [Ball](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=0033)
+* [相思相愛のカップルを作成](https://www.evernote.com/shard/s302/sh/81bf8429-c95e-43fb-aa75-b1e9aab4d162/aebadd79d04aed237beae278b58893c1)
 
-* 元の計算式を復元するプログラムをつくれ !!  
-http://twitpic.com/2xzjbz/full
+## 特別イベント
+- カナディアンアカデミーのBenくん(小5)によるプログラマインタビュー
+- @techno_tanoC さんによる発表
+ - [スライド](https://docs.google.com/viewer?url=http%3A%2F%2Frakugakist.youpage.jp%2Fwp-content%2Fuploads%2F2014%2F04%2Fruby_func_org.pdf)
+- @maikeru のビデオメッセージ公開
 
-* 数当てゲーム その２(Hit&Blow)  
-http://vipprog.net/wiki/exercise.html#ffeaab60
+## 各自成果報告、感想など
 
-* Intersection of Rectangles  
-http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=0059
+### 伊藤淳一([@jnchito](https://twitter.com/jnchito))
 
-* 10 x 10の迷路を解く  
-http://vipprog.net/wiki/exercise.html#d4135691
+#### 書いたコード(GihHubリポジトリやGistのURL)
+- https://github.com/JunichiIto/konkatsu
 
-* Ball  
-http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=0033
+#### 参考にしたWebサイトや書籍(もしあれば)
+- http://www.ruby-doc.org/core-2.1.1/Enumerable.html
+- http://www.ruby-doc.org/core-2.1.1/Array.html
 
-* 相思相愛のカップルを作成  
-https://www.evernote.com/shard/s302/sh/81bf8429-c95e-43fb-aa75-b1e9aab4d162/aebadd79d04aed237beae278b58893c1
+#### 参加レポート(ブログ)
+- (Coming soon)
+
+#### 感想等
+- 初のMVP賞ゲット！！でも主催者がもらうとちょっと悪い気がしますね ^^;
+- 時間があれば積極的に他のメンバーをヘルプしに行こうと思いましたが、意外と時間がかかったのと、自分のコードのリファクタリングに熱中しすぎてしまい、ほとんどヘルプできませんでした。申し訳ない(><)
+- カナディアンアカデミーでの開催はいろんな意味で刺激的でした。たまに会場を変えてみるのも良いですね。 @shinokada さん、どうもありがとうございました！
+
+***
+↓以下のテンプレートをコピーして使ってください。
+
+### 名前([@twitter](https://twitter.com/))
+
+#### 書いたコード(GihHubリポジトリやGistのURL)
+
+#### 参考にしたWebサイトや書籍(もしあれば)
+
+#### 参加レポート(ブログ)
+
+#### 感想等
