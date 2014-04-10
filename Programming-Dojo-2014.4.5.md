@@ -95,15 +95,11 @@ http://stackoverflow.com/
 皆さんありがとうございました。五ヶ月ぶりのRubyでしたがまたこれを機会にRuby Programmingを始めたいです。まだまだわからない事ばかりですがぼちぼち末長くやっていくつもりですのでよろしくおねがいします。点数制でランクを付ける方法は思いつかなかったので勉強になりました。質問ばかりすみませんでした。特に@jnchitoさんには何度も助けてもらいまして有り難うございました。
 
 @jnchitoさんにcode reviewをしてもらった後で習った事。
-- array#compact
+- array#compact, array#product, string#reverse, array#flatten
 - Updated ruby to 2.1.1
 - space before and after `{` and `}`
 - easier method name, e.g. `get_combi` rather than `getcombi`
-- array#product
-- 
--
--
-
+- etc. 
 ***
 
 ### 明石太陽([@taiyop](https://twitter.com/taiyop))
