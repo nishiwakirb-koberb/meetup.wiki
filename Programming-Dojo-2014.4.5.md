@@ -100,6 +100,7 @@ http://stackoverflow.com/
 - space before and after `{` and `}`
 - easier method name, e.g. `get_combi` rather than `getcombi`
 - etc. 
+
 ***
 
 ### 明石太陽([@taiyop](https://twitter.com/taiyop))
