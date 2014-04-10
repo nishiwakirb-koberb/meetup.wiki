@@ -110,6 +110,20 @@ https://github.com/onibakidd/marriage_hunting
 
 
 ***
+
+### techno_tanoC([@techno_tanoC](https://twitter.com/techno_tanoC))
+
+#### 書いたコード(GihHubリポジトリやGistのURL)
+https://gist.github.com/techno-tanoC/10120559
+←後日書き直した方。オリジナルはうｐし忘れて消えました。あまりの酷さに記憶から抜けてました・・・
+
+#### 感想等
+- プログラミングって難しいですね。当日はロクにアルゴリズムが思いつかず、酷いコードでした。
+- 確かパースする部分までは書けて、その後は四苦八苦。
+- アルゴリズムがまだまだ弱いです。
+- bundleの使い方も知らなかったので勉強します。
+
+***
 ↓以下のテンプレートをコピーして使ってください。
 
 ### 名前([@twitter](https://twitter.com/))
