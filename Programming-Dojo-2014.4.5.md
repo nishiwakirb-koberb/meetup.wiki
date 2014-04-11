@@ -122,6 +122,7 @@ https://github.com/onibakidd/marriage_hunting
 #### 書いたコード(GihHubリポジトリやGistのURL)
 https://gist.github.com/techno-tanoC/10120559
 ←後日書き直した方。オリジナルはうｐし忘れて消えました。あまりの酷さに記憶から抜けてました・・・
+https://github.com/techno-tanoC/couple
 
 #### 感想等
 - プログラミングって難しいですね。当日はロクにアルゴリズムが思いつかず、酷いコードでした。
