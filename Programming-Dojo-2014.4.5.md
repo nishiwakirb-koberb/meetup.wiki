@@ -130,6 +130,24 @@ https://gist.github.com/techno-tanoC/10120559
 - bundleの使い方も知らなかったので勉強します。
 
 ***
+### 寺田 大輔([@aq2bq](https://twitter.com/aq2bq))
+
+#### 書いたコード(GihHubリポジトリやGistのURL)
+- 準備中
+
+#### 参考にしたWebサイトや書籍(もしあれば)
+- [http://qiita.com/jnchito/items/dedb3b889ab226933ccf](http://qiita.com/jnchito/items/dedb3b889ab226933ccf)
+
+#### 参加レポート(ブログ)
+- 準備中
+
+#### 感想等
+- またしても問題を甘く考えて先にコードに手を出してしまって、完成できなかったので「まずはアルゴリズム」を心に彫っておこうと思う。
+- できなかったものの挑戦しがいのある問題の難易度がよかった。
+- カナディアン・アカデミーすごい！羨ましくなるくらい良い環境！
+
+***
+
 ↓以下のテンプレートをコピーして使ってください。
 
 ### 名前([@twitter](https://twitter.com/))
