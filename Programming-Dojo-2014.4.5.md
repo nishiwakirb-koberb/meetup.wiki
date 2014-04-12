@@ -4,7 +4,7 @@
 * 告知: http://nishiwaki-higashinadarb.doorkeeper.jp/events/10097
 * お題: [相思相愛のカップルを作成](https://www.evernote.com/shard/s302/sh/81bf8429-c95e-43fb-aa75-b1e9aab4d162/aebadd79d04aed237beae278b58893c1) ※例題を解くところまで
 * MVP賞: 伊藤さん
-* 写真: (Coming soon)
+* 写真: https://www.flickr.com/photos/springaki/sets/72157643839652584
 
 ## 持ち寄った問題
 
@@ -149,6 +149,21 @@ https://github.com/techno-tanoC/couple
 
 ***
 
+### Aki([@spring_aki](https://twitter.com/spring_aki))
+
+#### 書いたコード(GihHubリポジトリやGistのURL)
+- https://github.com/springaki/match_making_quiz
+
+#### 参考にしたWebサイトや書籍(もしあれば)
+- http://miyamae.github.io/rubydoc-ja/2.0.0/#!/class/-array.html
+- http://miyamae.github.io/rubydoc-ja/2.0.0/#!/class/-enumerable.html
+- http://miyamae.github.io/rubydoc-ja/2.0.0/#!/class/-hash.html
+
+#### 感想等
+- やっぱり学校は特別な学びの姿勢が生まれる独特な環境だと思いました。メンバーである岡田さん(@shinokada)の好意でカナディアン・アカデミーを借りる事ができたのはとても嬉しい体験でした。ありがとうございました !!
+- アルゴリズムをうまく構築できない人向けにみんなで設計方法を共有するディスカッションタイムを設けてもいいかなーと感じました。次回開催に向けてのTryですね。
+
+***
 ↓以下のテンプレートをコピーして使ってください。
 
 ### 名前([@twitter](https://twitter.com/))
