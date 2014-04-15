@@ -134,7 +134,7 @@ https://github.com/techno-tanoC/couple
 ### 寺田 大輔([@aq2bq](https://twitter.com/aq2bq))
 
 #### 書いたコード(GihHubリポジトリやGistのURL)
-- 準備中
+- [https://github.com/aq2bq/best_couples](https://github.com/aq2bq/best_couples)
 
 #### 参考にしたWebサイトや書籍(もしあれば)
 - [http://qiita.com/jnchito/items/dedb3b889ab226933ccf](http://qiita.com/jnchito/items/dedb3b889ab226933ccf)
