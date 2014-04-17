@@ -17,7 +17,7 @@
 * [相思相愛のカップルを作成](https://www.evernote.com/shard/s302/sh/81bf8429-c95e-43fb-aa75-b1e9aab4d162/aebadd79d04aed237beae278b58893c1)
 
 ## 特別イベント
-- カナディアンアカデミーのBenくん(小5)によるプログラマインタビュー
+- カナディアンアカデミーのBくん(小5)によるプログラマインタビュー
 - @techno_tanoC さんによる発表
  - [スライド](https://docs.google.com/viewer?url=http%3A%2F%2Frakugakist.youpage.jp%2Fwp-content%2Fuploads%2F2014%2F04%2Fruby_func_org.pdf)
 - @maikeru のビデオメッセージ公開
