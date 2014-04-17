@@ -20,6 +20,7 @@
 - カナディアンアカデミーのBくん(小5)によるプログラマインタビュー
 - @techno_tanoC さんによる発表
  - [スライド](https://docs.google.com/viewer?url=http%3A%2F%2Frakugakist.youpage.jp%2Fwp-content%2Fuploads%2F2014%2F04%2Fruby_func_org.pdf)
+- @maikeru のビデオメッセージ公開
 
 ## 各自成果報告、感想など
 
