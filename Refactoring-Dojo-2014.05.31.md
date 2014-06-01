@@ -19,6 +19,7 @@
 - http://www.ruby-doc.org/core-2.1.2/Array.html
 - http://www.ruby-doc.org/core-2.1.2/Fixnum.html
 - http://www.ruby-doc.org/core-2.1.2/String.html
+- http://www.ruby-doc.org/core-2.1.2/Hash.html
 - etc
 
 #### 参加レポート(ブログ)
