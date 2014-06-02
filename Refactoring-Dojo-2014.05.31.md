@@ -47,6 +47,29 @@
   - 人がリファクタリングしていく過程を見られるのは勉強になります。
 - 新しい人が多く参加してくれて楽しかったです
 
+
+### 荻竜也([@t_oginogin](https://twitter.com/t_oginogin ))
+
+#### 書いたコード(GihHubのURL)
+- https://github.com/t-oginogin/name-index
+- https://github.com/t-oginogin/bonus-drink
+
+#### 参考にしたWebサイトや書籍(もしあれば)
+- http://ref.xaio.jp/ruby/classes/enumerable/each_with_object
+- http://blog.query1000.com/archives/37455331.html
+- http://docs.ruby-lang.org/ja/1.9.3/doc/spec=2fdef.html
+
+#### 参加レポート(ブログ)
+
+#### 感想等
+- 自分では思いつかない方法で実現しているのを見て、また勉強になりました。
+- group_by、select、zip、codepoints、ord、chrなど知っていると便利そうなメソッドが認識できたことも良かったです。
+- vimの使い方も一つ覚えて賢くなれました！
+- 他の人の使っているツールが気になりました。（どうやってデバッグしてるのかなど）
+- 数値計算関係のライブラリはRubyよりPythonが見つけやすいと教えてもらい、世界は広いなあと思いました。
+- 懇親会は楽しすぎて飲み過ぎました、、、
+- 全体的に、テンション上がりまくりでした！
+
 ***
 ↓以下のテンプレートをコピーして使ってください。
 
