@@ -70,6 +70,30 @@
 - 懇親会は楽しすぎて飲み過ぎました、、、
 - 全体的に、テンション上がりまくりでした！
 
+
+### 小林功一([@koichi0814](https://twitter.com/koichi0814))
+
+#### 書いたコード(GihHubのURL)
+- https://github.com/t-oginogin/name-index
+
+#### 参考にしたWebサイトや書籍(もしあれば)
+- http://ref.xaio.jp/ruby/classes/array
+- http://tm.root-n.com/programming:ruby:etc:sort
+- http://saj-kz.hatenablog.com/entry/2014/02/11/222137
+- http://easyramble.com/ruby-dynamic-variables.html
+- http://yakinikunotare.boo.jp/orebase/index.php?Ruby%2F%CA%B8%BB%FA%CE%F3%A4%AB%A4%E91%CA%B8%BB%FA%CC%DC%A4%F2%BC%E8%A4%EA%BD%D0%A4%B9
+- http://ref.xaio.jp/ruby/classes/enumerable/group_by
+
+#### 感想等
+- 西脇ってキーワードがなかったら多分参加してなかったと思います(笑)
+  - 極めつけは小野で勉強会をやっていたという事ですけど。
+- 勉強会に参加する前の勉強会のイメージは、一部のITマニアやなんちゃってプログラマーが自己満足でやっているというイメージを持っていました。（そういう勉強会しか知らなかったんですね。すみません。）
+- 勉強会を終えて、この西脇.rb & 東灘.rbには色んな分野の人が集まってて、それぞれの分野でも志高くてruby以外の部分でも色々勉強になりました。
+- 今の会社に入って5年が経つのですが、IT関連の技術には本当に遠ざかっていてこのままではダメだなーって思ってたところだったので、勉強会のお陰で闘志に火が点きました！
+- 自分のコードにはまだまだ改善の余地があるなと思いました。（まだまだ伸びる気がする！）
+- 参加して本当に良かったです。
+
+
 ***
 ↓以下のテンプレートをコピーして使ってください。
 
