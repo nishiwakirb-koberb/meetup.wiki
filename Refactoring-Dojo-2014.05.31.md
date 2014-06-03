@@ -74,7 +74,7 @@
 ### 小林功一([@koichi0814](https://twitter.com/koichi0814))
 
 #### 書いたコード(GihHubのURL)
-- https://github.com/t-oginogin/name-index
+- https://github.com/Koichi-Kobayashi/name-index
 
 #### 参考にしたWebサイトや書籍(もしあれば)
 - http://ref.xaio.jp/ruby/classes/array
