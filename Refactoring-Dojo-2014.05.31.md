@@ -201,6 +201,21 @@
 等々まだまだ知らない事ばかりでもっとcode-readingをしないと行けないなー痛感しました。
 
 ***
+### Aki([@spring_aki](https://twitter.com/spring_aki))
+
+#### 自分の解答(GitHubのURL)
+- https://github.com/springaki/name-index
+- https://github.com/springaki/bonus-drink
+
+#### 参考にしたWebサイトや書籍(もしあれば)
+- http://miyamae.github.io/rubydoc-ja/2.0.0/#!/doc/index.html
+
+#### 感想等
+- この規模の問題でもみんなの解答がバラバラで面白かったです。
+- 解法の考え方が同じ人は当然のようにリファクタリングしていく過程で同じようなコードになったので(当たり前なんだけど)、それもリファクタリングしていて面白い点でしたね。
+- 問題を与えられてどこまで想定外の事を考えてどこまでを考えてないかも各自バラバラだったので面白かったです。たとえば "ヲ"で始まる苗字の人はどうするのかとか。
+
+***
 ↓以下のテンプレートをコピーして使ってください。
 
 ### 名前([@twitter](https://twitter.com/))
