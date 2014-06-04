@@ -185,6 +185,21 @@
 - 次やるなら、もっと正解が複数ありそうなやつもやってみたい。
 
 ***
+### 岡田慎一([@shinokada](https://twitter.com/shinokada))
+
+#### 書いたコード(GitHubのURL)
+-[bonus drink](https://github.com/shinokada/bonus-drink)
+-[name index](https://github.com/shinokada/name-index)
+
+#### 感想及び新しく習った事
+- Use each_with_object instead of inject/reduce
+- Hash.new{|h, k| h[k] = []})
+- chunk
+- pred
+
+等々まだまだ知らない事ばかりでもっとcode-readingをしないと行けないなー痛感しました。
+
+***
 ↓以下のテンプレートをコピーして使ってください。
 
 ### 名前([@twitter](https://twitter.com/))
