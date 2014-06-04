@@ -188,8 +188,9 @@
 ### 岡田慎一([@shinokada](https://twitter.com/shinokada))
 
 #### 書いたコード(GitHubのURL)
--[bonus drink](https://github.com/shinokada/bonus-drink)
--[name index](https://github.com/shinokada/name-index)
+
+- [bonus drink](https://github.com/shinokada/bonus-drink)
+- [name index](https://github.com/shinokada/name-index)
 
 #### 感想及び新しく習った事
 - Use each_with_object instead of inject/reduce
