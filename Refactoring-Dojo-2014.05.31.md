@@ -10,7 +10,7 @@
 
 ### 伊藤淳一([@jnchito](https://twitter.com/jnchito))
 
-#### 自分の解答(GihHubのURL)
+#### 自分の解答(GitHubのURL)
 - https://github.com/JunichiIto/name-index/tree/answer
 - https://github.com/JunichiIto/bonus-drink/tree/answer
 
@@ -33,7 +33,7 @@
 
 ### 村瀬洋介([@yohm13](https://twitter.com/yohm13))
 
-#### 書いたコード(GihHubのURL)
+#### 書いたコード(GitHubのURL)
 - https://github.com/yohm/name-index
 - https://github.com/yohm/bonus-drink
 
@@ -50,7 +50,7 @@
 
 ### 荻竜也([@t_oginogin](https://twitter.com/t_oginogin ))
 
-#### 書いたコード(GihHubのURL)
+#### 書いたコード(GitHubのURL)
 - https://github.com/t-oginogin/name-index
 - https://github.com/t-oginogin/bonus-drink
 
@@ -73,7 +73,7 @@
 
 ### 小林功一([@koichi0814](https://twitter.com/koichi0814))
 
-#### 書いたコード(GihHubのURL)
+#### 書いたコード(GitHubのURL)
 - https://github.com/Koichi-Kobayashi/name-index
 
 #### 参考にしたWebサイトや書籍(もしあれば)
@@ -96,7 +96,7 @@
 
 ### elgoog([@elgoog5](https://twitter.com/elgoog5))
 
-#### 書いたコード(GihHubのURL)
+#### 書いたコード(GitHubのURL)
 - https://github.com/elgoog/name-index
 - https://github.com/elgoog/bonus-drink
 
@@ -116,7 +116,7 @@
 
 ### 下田祐士([@yuji_shimoda](https://twitter.com/yuji_shimoda))
 
-#### 書いたコード(GihHubのURL)
+#### 書いたコード(GitHubのURL)
 - https://github.com/yuji-shimoda/bonus-drink
 
 #### 参考にしたWebサイトや書籍(もしあれば)
@@ -133,7 +133,7 @@
 
 ### たかえす ゆうじ([@yusabana](https://twitter.com/yusabana))
 
-#### 書いたコード(GihHubのURL)
+#### 書いたコード(GitHubのURL)
 
 - https://github.com/yusabana/name-index
 - https://github.com/yusabana/bonus-drink
@@ -152,13 +152,29 @@
 自分は理解するのに時間がかかってしまうので、もっとコードを読む場面を増やしつつ色んなコードに触れていこうと改めて痛感しました。  
 - BonusDrinkの問題で、再帰とか数学的なことを意識せず、やりたい状況をそのままコードに落としこんで書かれていたのはとてもわかりやすくて、すごいと思いました。
 
+***
+
+### 寺田 大輔 ([@aq2bq](https://twitter.com/aq2bq))
+
+#### 書いたコード(GitHubのURL)
+- [https://github.com/aq2bq/name-index](https://github.com/aq2bq/name-index)
+- [https://github.com/aq2bq/bonus-drink](https://github.com/aq2bq/bonus-drink)
+
+#### 参考にしたWebサイトや書籍(もしあれば)
+[サクサク引ける Ruby リファレンスマニュアル](http://miyamae.github.io/rubydoc-ja/2.1.0/#!/doc/index.html)
+
+#### 感想等
+- 普段、自力で辿り着かない高度なテクニックを小さな課題で学ぶことができてチカラになった。
+- 今更人に聞けないシリーズな知識も得ることができて今後コーディングにいかせそう。 m..nとm...nの違いとか。
+- 復活せよ！我が算数力！
+- 懇親会も大盛り上がりで楽しかった！
 
 ***
 ↓以下のテンプレートをコピーして使ってください。
 
 ### 名前([@twitter](https://twitter.com/))
 
-#### 書いたコード(GihHubのURL)
+#### 書いたコード(GitHubのURL)
 
 #### 参考にしたWebサイトや書籍(もしあれば)
 
