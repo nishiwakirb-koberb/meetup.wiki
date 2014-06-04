@@ -170,6 +170,21 @@
 - 懇親会も大盛り上がりで楽しかった！
 
 ***
+
+### 西田　将幸 ([@sutetotanuki](https://twitter.com/sutetotanuki))
+
+#### 書いたコード(GitHubのURL)
+- [https://github.com/sutetotanuki/name-index](https://github.com/sutetotanuki/name-index)
+- [https://github.com/sutetotanuki/bonus-drink](https://github.com/sutetotanuki/bonus-drink)
+
+#### 参考にしたWebサイトや書籍(もしあれば)
+
+#### 感想等
+- まだまだ知らないメソッドやシンタックスがあって勉強になった。
+- 新しい人の参加で、バックグランドの幅がさらに広がった用に感じる。共同してなんかつくったらいいものが出来そうw
+- 次やるなら、もっと正解が複数ありそうなやつもやってみたい。
+
+***
 ↓以下のテンプレートをコピーして使ってください。
 
 ### 名前([@twitter](https://twitter.com/))
