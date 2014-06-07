@@ -216,6 +216,22 @@
 - 問題を与えられてどこまで想定外の事を考えてどこまでを考えてないかも各自バラバラだったので面白かったです。たとえば "ヲ"で始まる苗字の人はどうするのかとか。
 
 ***
+### techno_tanoC([@techno_tanoC](https://twitter.com/techno_tanoC))
+
+#### 書いたコード(GitHubのURL)
+ - https://github.com/techno-tanoC/bonus-drink
+ - https://github.com/techno-tanoC/name-index
+
+#### 参考にしたWebサイトや書籍(もしあれば)
+ - http://www.ruby-doc.org/core-2.1.2/Array.html
+ - http://www.ruby-doc.org/core-2.1.2/Hash.html
+ - http://www.ruby-doc.org/core-2.1.2/String.html
+
+#### 感想等
+ - bonus_drinkでは一行の再帰が印象に残ってます。
+ - アルゴリズム辺りの弱さを再認識しました。
+
+***
 ↓以下のテンプレートをコピーして使ってください。
 
 ### 名前([@twitter](https://twitter.com/))
