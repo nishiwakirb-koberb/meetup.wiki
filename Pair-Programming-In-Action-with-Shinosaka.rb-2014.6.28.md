@@ -1,4 +1,3 @@
-
 ## 概要
 * 日時: 2014/6/28 (Sat) 13:00-18:00
 * 場所: [リバティフィッシュ](http://www.libertyfish.co.jp/)
@@ -10,6 +9,10 @@
 ## 各自成果報告、感想など
 
 ### 伊藤淳一([@jnchito](https://twitter.com/jnchito))
+
+#### ペアで書いたコード
+
+- [ito-hiura](https://github.com/nishiwaki-higashinadarb/pair-programming-in-action/tree/ito-hiura/20140628/vending-machine)
 
 #### 参考にしたWebサイトや書籍
 - [過去に自分で解いた自動販売機問題](https://github.com/JunichiIto/vending_machine)
@@ -29,6 +32,8 @@
 ↓以下テンプレ
 
 ### 名前([@twitter](https://twitter.com/))
+
+#### ペアで書いたコード
 
 #### 参考にしたWebサイトや書籍
 
