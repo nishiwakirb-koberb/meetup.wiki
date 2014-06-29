@@ -45,6 +45,7 @@ https://www.relishapp.com/
 - あれだけのコード量でも他のチームが書いたコード & コードレビューで話し合った内容は刺激が多くて勉強になりました。
 - 懇親会:beers:はひたすら楽しかった。お互いの今後の活動内容やら仕事の動向やら色々話しできて楽しかったです :smile:
 
+***
 
 ### Taiyo Akashi([@taiyop](https://twitter.com/taiyop))
 
