@@ -110,6 +110,21 @@ https://www.relishapp.com/
 - 懇親会の帰りに、思いっきり道に迷って1時間くらい歩き回ってしまったことは秘密です。
 
 ***
+
+### kobayashi shoji ([@fmfmfm](https://twitter.com/fmfmfm/))
+#### [ice-kobayashi](https://github.com/nishiwaki-higashinadarb/pair-programming-in-action/tree/ice-kobayashi/20140628/vending-machine)
+
+#### 感想等
+- 初心者でしたがフォローしてもらって大丈夫でした
+- @iceさんに丁寧に教えてもらって悪いなとも思いました（お金取れるレベルじゃ）
+- rubyの道へ一歩踏み込めました
+- ペアプロでひっぱってもらってるとruby書けてる感じが実感できました
+- 環境構築が一番難しかった気がします
+- 問題はこの先が難しそうでおもしろそうでした
+- rubyがもっと分かればコードレビューがだいぶ楽しいと思う
+- 覚えたことを復習しながらコードを書いてみます
+
+***
 ↓以下テンプレ
 
 ### 名前([@twitter](https://twitter.com/))
