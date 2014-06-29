@@ -112,6 +112,8 @@ https://www.relishapp.com/
 ***
 
 ### kobayashi shoji ([@fmfmfm](https://twitter.com/fmfmfm/))
+
+#### ペアで書いたコード
 #### [ice-kobayashi](https://github.com/nishiwaki-higashinadarb/pair-programming-in-action/tree/ice-kobayashi/20140628/vending-machine)
 
 #### 感想等
