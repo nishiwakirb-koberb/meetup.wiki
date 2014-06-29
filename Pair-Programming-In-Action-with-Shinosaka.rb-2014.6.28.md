@@ -69,6 +69,25 @@ https://www.relishapp.com/
 - 伊藤さんが出題されていたCodeIQのフィードバックの修正とリファクタリングしたコードを少し見てもらいたかったのですが、タイミングを逃してしまったのが残念。
 
 ***
+### 弘野([@hilohiro](https://twitter.com/hilohiro/))
+
+#### ペアで書いたコード
+- [kytiken_hirono](https://github.com/nishiwaki-higashinadarb/pair-programming-in-action/tree/kytiken_hirono/20140628/vending-machine/kytiken_hirono)
+- [あとで手直ししたコード](https://github.com/nishiwaki-higashinadarb/pair-programming-in-action/tree/hirono/20140628/vending-machine/kytiken_hirono)
+
+#### 参考にしたWebサイトや書籍
+- [TDDBC仙台 課題用語集](http://devtesting.jp/tddbc/?TDDBC%E4%BB%99%E5%8F%B002%2F%E8%AA%B2%E9%A1%8C%E7%94%A8%E8%AA%9E%E9%9B%86)
+
+#### 参加レポート
+
+#### 感想等
+- 初めてのペアプロでどこまで意見を言うのか試行錯誤をしながら進めるのが難しかった。  
+  もう少しアドバイスしても良かったかも知れない。
+- rspecではほとんど書いていなかったのでいろいろと勉強になった。
+- アジャイルなオブジェクト指向設計で考えると要求が進むにつれてモデル(特に構造)が複雑になるのが良かった。
+- 懇親会は結局また最後までいられなくて残念でした。
+
+***
 ↓以下テンプレ
 
 ### 名前([@twitter](https://twitter.com/))
