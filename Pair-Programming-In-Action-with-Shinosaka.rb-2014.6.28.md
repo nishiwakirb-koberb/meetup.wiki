@@ -56,6 +56,18 @@ https://www.relishapp.com/
 - 最後の懇親会でも、rubyに限らず色々な技術的な話を出来たので、有意義に感じれました。プロセスとスレッドの違いの事や、ニューラルネットワークや回路の事等話したり、とても濃い時間を過ごせました。
 
 ***
+
+### Shinichi Matsuda([@matsushin11](https://twitter.com/matsushin11))
+
+#### ペアで書いたコード
+- [yoshida-matsuda-yalab](https://github.com/nishiwaki-higashinadarb/pair-programming-in-action/tree/yoshida-matsuda-yalab/20140628/vending-machine)
+
+#### 感想等
+- とにかく勉強になりました。ほぼRuby初心者だったためペアプロして頂いた方には迷惑をかけてしまったかもしれませんが、本当に有意義な時間でした。単純に文法に始まり、変数名・関数名のつけ方等が特に参考になりました。レビューでは経験の多い方同志でもやはり細かい書き方や考え方の違い等あって面白いなと感じました。もっと話についていけるように頑張りたいと思いますし、せっかくなので課題の最後まで取り組んでみようかと思います。
+
+- 伊藤さんが出題されていたCodeIQのフィードバックの修正とリファクタリングしたコードを少し見てもらいたかったのですが、タイミングを逃してしまったのが残念。
+
+***
 ↓以下テンプレ
 
 ### 名前([@twitter](https://twitter.com/))
