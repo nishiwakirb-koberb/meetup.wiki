@@ -50,6 +50,7 @@ https://www.relishapp.com/
 
 #### ペアで書いたコード
 - [yusabana_taiyop](https://github.com/nishiwaki-higashinadarb/pair-programming-in-action/tree/yusabana-taiyop/20140628/vending-machine)
+
 #### 感想等
 - 自分の知らない部分を学べるので、とても有意義な時間でした。また、コードのメソッド名や構成を決めるときにこうした方がいいんじゃないかとお互い議論出来たりしたので、ペアプロっぽく取り組めたのも良かったです。
 - 最後の懇親会でも、rubyに限らず色々な技術的な話を出来たので、有意義に感じれました。プロセスとスレッドの違いの事や、ニューラルネットワークや回路の事等話したり、とても濃い時間を過ごせました。
