@@ -1,7 +1,7 @@
 ## 概要
 * 日時: 2014/6/28 (Sat) 13:00-18:00
 * 場所: [リバティフィッシュ](http://www.libertyfish.co.jp/)
-* 告知: http://nishiwaki-higashinadarb.doorkeeper.jp/events/12389
+* 告知: [西脇.rb & 東灘.rb](http://nishiwaki-higashinadarb.doorkeeper.jp/events/12389) / [Shinosaka.rb](http://shinosakarb.doorkeeper.jp/events/11944)
 * お題: [TDDBC 自動販売機問題](http://devtesting.jp/tddbc/?TDDBC%E5%A4%A7%E9%98%AA2.0%2F%E8%AA%B2%E9%A1%8C)
 * 書いたコード: [20140628 - GitHub](https://github.com/nishiwaki-higashinadarb/pair-programming-in-action/tree/master/20140628/vending-machine) (実際のコードは別々のブランチにあります)
 * 写真: [伊藤撮影分](http://f.hatena.ne.jp/JunichiIto/nshgrb/)
