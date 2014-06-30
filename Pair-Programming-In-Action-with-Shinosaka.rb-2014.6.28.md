@@ -89,7 +89,7 @@ https://www.relishapp.com/
 
 ***
 
-### 名前([@t_oginogin](https://twitter.com/t_oginogin))
+### 荻 竜也([@t_oginogin](https://twitter.com/t_oginogin))
 
 #### ペアで書いたコード
 [sera-ogi](https://github.com/nishiwaki-higashinadarb/pair-programming-in-action/tree/sera-ogi)
