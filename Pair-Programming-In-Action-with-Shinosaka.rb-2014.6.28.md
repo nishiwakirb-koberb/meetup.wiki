@@ -147,6 +147,24 @@ https://www.relishapp.com/
 - 懇親会ではソフトウェア業界の働き方？などの話も聞けて興味深かったです。
 
 ***
+
+### sutetotanuki([@sutetotanuki](https://twitter.com/sutetotanuki))
+
+#### ペアで書いたコード
+[usami-nishida](https://github.com/nishiwaki-higashinadarb/pair-programming-in-action/tree/usami-nishida/20140628/vending-machine)
+
+
+#### 参考にしたWebサイトや書籍
+
+#### 参加レポート
+
+#### 感想等
+- 自分の説明力不足を感じた。
+- TDDの題材ということで、意識してTDDしてみたけどうまくいかなかった。
+- 懇談会で今のJavaの話を聞けて楽しかった(Rubyじゃないw)
+- やっぱり、コードレビューは大事だと感じた。人のを見るのも勉強になるし、自分のコードでも気づかない改善点があった。
+
+***
 ↓以下テンプレ
 
 ### 名前([@twitter](https://twitter.com/))
