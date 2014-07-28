@@ -312,7 +312,7 @@ Objective-Cは食えないヤツ。
 
 #### 相談会で発生した議論のメモ
 
-- Memo(https://www.evernote.com/shard/s115/sh/ddf9733e-eaee-487e-ac4e-1671e4033a68/669955653b4b5608bc1eeaebbb186287)
+- [Memo](https://www.evernote.com/shard/s115/sh/ddf9733e-eaee-487e-ac4e-1671e4033a68/669955653b4b5608bc1eeaebbb186287)
 
 
 #### 感想等
