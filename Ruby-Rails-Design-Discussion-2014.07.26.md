@@ -36,7 +36,7 @@
 
 ***
 
-### 名前([@t_oginogin](https://twitter.com/t_oginogin))
+### 荻([@t_oginogin](https://twitter.com/t_oginogin))
 
 #### 相談会で得られた回答や、他の人のQ&Aから学んだこと、役に立ったこと等
 
@@ -91,7 +91,7 @@
 
 ***
 
-### 名前([@aguuu](https://twitter.com/aguuu))
+### 栩平([@aguuu](https://twitter.com/aguuu))
 
 #### 相談会で得られた回答や、他の人のQ&Aから学んだこと、役に立ったこと等
 
@@ -327,7 +327,7 @@ Objective-Cは食えないヤツ。
 
 ↓以下テンプレ
 
-### 名前([@twitter](https://twitter.com/xxx))
+### あなたの名前([@twitter](https://twitter.com/xxx))
 
 #### 相談会で得られた回答や、他の人のQ&Aから学んだこと、役に立ったこと等
 
