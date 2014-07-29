@@ -275,7 +275,7 @@ BtoCだと結構そういうのが多いんですかね。
 - [Aipoリマインダーのソース](https://github.com/Koichi-Kobayashi/AipoReminder)
 - [AipoリマインダーをVectorからダウンロード](http://www.vector.co.jp/soft/winnt/net/se476433.html)
 - 突然のLT依頼に戸惑いましたが、RubyMineをOSSライセンスで手に入れるという事に一石を投じましたかね。  
-皆さんGEM作りましょう。
+皆さんgem作りましょう。
 - 本当はAipoリマインダーでやりたい事を語ろうかと思っていたのですが、一杯いっぱいで出来ませんでした。
 - とりあえず、SwiftでMac版を作るのだけは確定しています。  
 Objective-Cでも少し作ったのですが、iPhoneに通知が来る所まで作ってお腹いっぱいになってしまいました。。。  
