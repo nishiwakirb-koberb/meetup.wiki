@@ -75,8 +75,7 @@
 
 #### 相談会で発生した議論のメモ
 
-- [youRoomに載せています](https://www.youroom.in/r/33823/entries/6366724)。
-- 公開出来るようにまとめ中…
+- [実況(?)ログ](http://www.evernote.com/shard/s26/sh/c52057b4-dd8c-411c-b5de-c0da27d1ca3f/357a0eeb071cc0cfa394bcd84811b97f)
 
 #### 参加レポート(ブログURL)
 
