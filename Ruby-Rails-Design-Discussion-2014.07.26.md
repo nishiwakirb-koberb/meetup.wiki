@@ -267,6 +267,7 @@ BtoCだと結構そういうのが多いんですかね。
 - 相談会が終わってから相談というか聞いてみたい事を思いつきました。  
 「エラーの管理（？）ってどうしているのかな？」って事を聞けば良かったです。  
 業務システムで良くやるのはJavaの場合、log4jでログをファイルに出力したりするんですけど、Railsだったらどういうのが多いのかなぁって気になって調べてみたら、Airbrakeやクローンのerrbitが良さ気な気がしました。  
+[Airbrakeやerrbitはruby Toolboxでも上位でした。](https://www.ruby-toolbox.com/categories/exception_notification)
 
 #### 相談やLTで使った資料
 
