@@ -49,6 +49,40 @@ postとgetの使い分けなど本来の目的に合ったものを使うとい�
 また，機会があれば参加したいと思ってます．
 
 ***
+
+### 松田晋一([@matsushin11](https://twitter.com/matsushin11))
+
+#### テーマ
+
+paiza Online Hackathon Liteのロジック問題を解く
+※単純に腕試しとして解いただけです
+
+[天才火消しエンジニア霧島「もしPMおじさんが丸投げを覚えたら」](https://paiza.jp/poh/kirishima)
+
+#### 成果物
+
+[https://github.com/Matsushin/paiza-kirishima](https://github.com/Matsushin/paiza-kirishima)
+
+#### 参考にしたWebサイトや書籍
+* Webサイト → [combinationメソッド](http://ref.xaio.jp/ruby/classes/array/combination)
+
+* 書籍 → パーフェクトPHP
+
+#### 参加レポート
+
+#### 感想等
+今回も有意義な時間を過ごすことができました。  
+単純に答えを出すロジックを実装するだけでなく、効率的な処理にするところまで進めたかったがそこまで全然たどり着かなかった。  
+それどころか開始2時間で自分の考えるロジックをコードにどう落とし込むかが分からず焦った。  
+combinationメソッドに救われました。  
+しかし実際のアプリケーションでどのような場面でこのメソッドを利用するのか謎です。  
+また、問題を解いていたのは自分ひとりだけなので成果発表時に他の方は意見を出しづらかったのではないかと思う。  
+設計の観点や細かい点で意見をもらえたのは良かったです。  
+次回はもう少し工夫しようかと。  
+
+合宿を楽しみにしています！
+
+***
 ↓以下テンプレ
 
 ### 名前([@twitter](https://twitter.com/))
