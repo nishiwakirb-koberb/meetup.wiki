@@ -180,6 +180,36 @@ http://qiita.com/moriyaman/items/53b045258d55871b5902
 
 10月の合宿も参加できるように調整してみたいと思います。
 ***
+
+### 荻　竜也([@t_oginogin](https://twitter.com/t_oginogin))
+
+#### テーマ
+
+病原体検査結果管理アプリ
+
+#### 成果物
+
+https://github.com/t-oginogin/surveillance_pathogen
+（もう少し形になるまではPrivateRepositoryで進めます）
+
+#### 参考にしたWebサイトや書籍
+
+- [Railsドキュメント](http://railsdoc.com)
+- https://github.com/t-oginogin/awesome_eventes
+- https://github.com/t-oginogin/merge_fasta
+
+#### 参加レポート
+
+#### 感想等
+
+- 初カフーツでコワーキングスペースの雰囲気がわかって良かったです。（貸し切り状態でないときがどんな感じなのか気になります）
+- 思ってた以上に集中して作業できたと思います。でも、せっかくRubyistがたくさんいるので、詰まって調べて時間がかかったときに相談すれば良かったと後悔してます。
+- 他の人のスピード感とか使ってるメソッドとか関心事とか発想とか見れたのは刺激になりました。
+- 繰り上げレビューしてもらってありがとうございます。やはり直接意見を聞かせてもらえるのはいいですね！プロダクトそのものの方向性の軌道修正も検討します。
+- そろそろRubyMine使ってみようかと思いました。
+
+***
+
 ↓以下テンプレ
 
 ### 名前([@twitter](https://twitter.com/))
