@@ -259,6 +259,35 @@ Rails4.2のセットアップとminitest(powerassert)周りの設定で時間が
 
 ***
 
+### 寺田 大輔([@aq2bq](https://twitter.com/aq2bq))
+
+#### テーマ
+[以前のもくもく会](https://github.com/nishiwaki-higashinadarb/meetup/wiki/7th-2013.11.23#%E5%AF%BA%E7%94%B0-%E5%A4%A7%E8%BC%94aq2bq)で作ったgem「RSpex」の機能改良
+
+#### 成果物
+RSpex 0.05 -> 0.06 になりました。  
+
+- [https://rubygems.org/gems/rspex](https://rubygems.org/gems/rspex)
+- [https://github.com/aq2bq/rspex](https://github.com/aq2bq/rspex)
+
+#### 参考にしたWebサイトや書籍
+- Rubyリファレンス  
+[http://miyamae.github.io/rubydoc-ja/2.1.0/#!/doc/index.html](http://miyamae.github.io/rubydoc-ja/2.1.0/#!/doc/index.html)
+
+- RSpec 3への移行  
+[https://relishapp.com/rspec/docs/upgrade](https://relishapp.com/rspec/docs/upgrade)
+
+- Developing a RubyGem using Bundler  
+[https://github.com/radar/guides/blob/master/gem-development.md](https://github.com/radar/guides/blob/master/gem-development.md)
+
+#### 感想等
+- 最近Rubyにずっと触れていなかったので、Ruby世界への復帰リハビリになった
+- gemをリリースする為のgem、[gem-release](https://github.com/svenfuchs/gem-release)というgemがあるのを知った
+- 今回の改良点はとても小さかったので、次は根本的に使い勝手が向上するような改良に挑戦したい
+- 懇親会も楽しかった！ビールウマイ！
+
+***
+
 ↓以下テンプレ
 
 ### 名前([@twitter](https://twitter.com/))
