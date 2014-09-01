@@ -210,6 +210,55 @@ https://github.com/t-oginogin/surveillance_pathogen
 
 ***
 
+### たかえす([@yusabana](https://twitter.com/yusabana))
+
+#### テーマ
+
+gistのようなサービスを作る
+
+勉強する意味も含め、今まで使ってこなかったものを使ってやってみるのと、Rails4.2を先取りしてみる。
+
+- Rails4.2.0-beta1
+- minitest (power_assert)
+- テンプレートエンジンにSlim 
+
+#### 成果物
+
+[yusabana/nopaste](https://github.com/yusabana/nopaste)
+
+minitest, power-assertをセットアップした状態のタグ
+https://github.com/yusabana/nopaste/tree/minitest_powerassert
+
+#### 参考にしたWebサイトや書籍
+
+- Rails4.2セットアップ関連
+  - [Ruby on Rails 4.2 Release Notes — Ruby on Rails Guides](http://edgeguides.rubyonrails.org/4_2_release_notes.html)
+  - [Configuring Rails Applications — Ruby on Rails Guides](http://guides.rubyonrails.org/configuring.html)
+  - [Rails 4.2.0 beta1 ちょっとだけ見たのでメモしとく。 - そんなこと覚えてない](http://blog.eiel.info/blog/2014/08/22/rails4-beta/)
+
+- minitest(power/¥_assert)関連
+  - [hsbt/minitest-power_assert](https://github.com/hsbt/minitest-power_assert)
+  - [【assert回帰運動】railsでpower_assertを使う【レコンキスタ】 - komagata](http://docs.komagata.org/5190)
+  - [minitest - willnet.in](http://www.willnet.in/tags/minitest/)
+  - [Rails4で書いたアプリをMiniTest::Specでテストする - yo_waka's blog](http://waka.hatenablog.com/entry/2013/04/09/014936)
+
+- Slimテンプレート
+  - [Rails - Rubyのテンプレートエンジンをerbからslimに変更する際に変えた事 - Qiita](http://qiita.com/moriyaman/items/c0d60406422677bcb398)
+
+
+#### 参加レポート
+
+Rails4.2のセットアップとminitest(powerassert)周りの設定で時間が来てしまいました。アプリはscaffoldするところで終わってしまったのが残念だった。
+ただ、minitest(powerassert) の書き方のディスカッションができたので良かった。
+結果、power-assertのエラー時の表示は一瞬かっこ良くてテンション上がりましたが、乗り換えるほどかと言われるとそこまではないなという感じがしました。自分の中では今後も rspec でやったほうがいいなーという結論になりました。(慣れの問題もありますが。)
+
+#### 感想等
+
+もくもく会は、ある程度時間が短いので初期セットアップとかは事前にやっておくのが大事だなと思った。今回、環境のセットアップだけで終わったので。
+今回もありがとうございました。
+
+***
+
 ↓以下テンプレ
 
 ### 名前([@twitter](https://twitter.com/))
