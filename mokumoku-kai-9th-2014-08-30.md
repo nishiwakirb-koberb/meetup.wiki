@@ -286,21 +286,6 @@ RSpex 0.05 -> 0.06 になりました。
 - 今回の改良点はとても小さかったので、次は根本的に使い勝手が向上するような改良に挑戦したい
 - 懇親会も楽しかった！ビールウマイ！
 
-### 名前([@twitter](https://twitter.com/))
-
-#### テーマ
-
-#### 成果物
-
-#### 参考にしたWebサイトや書籍
-
-#### 参加レポート
-
-#### 感想等
-***
-
-↓以下テンプレ
-
 ### pinzolo([@pinzolo](https://twitter.com/pinzolo))
 
 #### テーマ
@@ -325,3 +310,44 @@ Webサービス化したいなと思ったけど、このデータがなんの�
 
 久しぶりの参加でしたが、楽しかったです。  
 合宿も楽しみにしていますので、よろしくお願いします。
+
+### 村瀬洋介([@yohm13](https://twitter.com/yohm13))
+
+#### テーマ
+- [ruby-processing](https://github.com/jashkenas/ruby-processing) を使ったお絵描き
+
+#### 成果物
+- 後ほど上げます。
+
+#### 参考にしたWebサイトや書籍
+- [インストール方法](https://github.com/jashkenas/ruby-processing/wiki/Installing-ruby-processing-on-the-mac)
+- [Nature of Code](http://natureofcode.com/book/)
+  - Processingのチュートリアル。物理的なシミュレーションを題材にしていて面白い。思わずe-bookを買ってしまった。
+- Nature of Code をRubyに移植したコード
+  - https://github.com/pierre-pat/The-Nature-of-Code-Examples
+
+#### 参加レポート
+
+#### 感想等
+- ruby-processingおもしろい！自分のロジックが簡単に可視化できて楽しくプログラミングできた
+  - 単純にprocessingをポートしただけではなく、RubyのOpen classを使ったプログラミングもできるのも面白い
+  - 色々とやりたい事があるので、しばらくこれで遊べそう
+  - 事前にざっとruby-processingについて予習していったので、当日は特にハマる事なく進める事ができた。
+- 時間はかなりタイトだったが、いろいろな話を広く聞けた点が良かった。
+
+***
+↓以下テンプレ
+### 名前([@twitter](https://twitter.com/))
+
+#### テーマ
+
+#### 成果物
+
+#### 参考にしたWebサイトや書籍
+
+#### 参加レポート
+
+#### 感想等
+***
+
+
