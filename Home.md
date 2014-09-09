@@ -2,6 +2,7 @@
 - [[mokumokukai-faq]]
 
 ## 西脇.rb & 東灘.rb 活動記録
+- [[mokumoku kai 9th 2014 08 30]]
 - [[Pair Programming In Action with Shinosaka.rb 2014.6.28]]
 - [[Refactoring Dojo 2014.05.31]]
 - [[Programming Dojo 2014.4.5]]
