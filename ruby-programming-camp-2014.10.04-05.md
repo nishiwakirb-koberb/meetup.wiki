@@ -28,7 +28,7 @@ http://qiita.com/taiyop/items/ad912af5a9da5835063b
 ありがとうございました！
 
 ***
-### 名前([@t_oginogin](https://twitter.com/t_oginogin))
+### 荻([@t_oginogin](https://twitter.com/t_oginogin))
 
 #### テーマ
 ゲノム解析データ処理ジョブ管理
