@@ -58,6 +58,40 @@ https://github.com/t-oginogin/ngs_teatime
 - もっと他の人の作業を見ておけばよかったと反省、、、（ちょっと集中しすぎてしまいました）
 
 ***
+### 下田　祐士([@yuji_shimoda](https://twitter.com/yuji_shimoda))
+
+#### テーマ
+- Rails アプリ(Kobe Rubyist Connect)の作成
+
+#### 成果物 (GitHubリポジトリやサイトのURL)
+- [Kobe Rubyist Connect](http://kobe.rubyist.co/)
+- [GitHub](https://github.com/yuji-shimoda/Rubyist-connect)
+
+#### 参考にしたWebサイトや書籍
+- [Bootstrap](http://getbootstrap.com/)
+- [omniauth-github](https://github.com/intridea/omniauth-github)
+- [font-awesome-rails](https://github.com/bokmann/font-awesome-rails)
+- [minimum-omniauth-scaffold](https://github.com/shu0115/minimum-omniauth-scaffold)
+
+#### 写真
+- まだ写真の整理まで手が回っていません。＃すみません
+
+#### 参加レポート
+- Blog の更新がかなり停滞しているので、時間を見つけて書きたいです。
+
+#### 感想等
+- 基本的な最低限の機能は、何とか実装できたつもり
+- scaffold の機能を実装しただけですが、すごく難しかったです。
+- GitHub を使って、複数人での開発工程を初めて経験しました。楽しかった。
+- Web アプリのデザインは、すごく難しい！だけど、楽しい！
+- テストコード無いとヤバイことを、実感しながら機能実装しています。rspec やらないと
+- ロングもくもく会とは別に、BBQ や 乗馬体験など色々なイベントが組まれていて脱帽しました。
+- 年に１回、出来るか出来ないかというイベントだと思いますが参加出来てよかった。＃奥さんありがとう
+- 弘野さんが、ガンガンIssues を挙げてくれるので発破が掛かって良い！笑
+- 一緒に Kobe Rubyist Connect 作りませんか？いずれは、Kobe が外れるくらい皆さんに使って貰いたい！
+
+***
+***
 ↓以下テンプレ
 ### 名前([@twitter](https://twitter.com/))
 
