@@ -91,6 +91,29 @@ https://github.com/t-oginogin/ngs_teatime
 - 一緒に Kobe Rubyist Connect 作りませんか？いずれは、Kobe が外れるくらい皆さんに使って貰いたい！
 
 ***
+
+### 宮崎海斗([@coco_0527](https://twitter.com/coco_0527))
+
+#### raccとrackでWebアプリケーションフレームワークを作る
+
+#### 成果物 (GitHubリポジトリやサイトのURL)
+
+
+#### 参考にしたWebサイトや書籍
+- http://i.loveruby.net/ja/projects/racc/doc/usage.html
+- http://www.mnet.ne.jp/~tnomura/racc.html
+- 村瀬さん、弘野さん、Akiさんのアドバイス
+
+#### 参加レポート
+やることで宣言していた実装を全て終えることが出来てよかったです。  
+raccでの構文解析が理解できてくると面白かったです。スクリプト言語の自作とかにも発展させたい。  
+
+#### 感想等
+とても有意義な2日間でした。ガッツリとスキルアップできた(つもり)がします。  
+プログラミング以外にも皆さんと色々お話したり、とても楽しかったです。  
+伊藤さん、Akiさん、来年も楽しみにしています(笑)
+
+***
 ***
 ↓以下テンプレ
 ### 名前([@twitter](https://twitter.com/))
