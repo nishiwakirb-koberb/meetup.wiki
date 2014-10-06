@@ -27,6 +27,35 @@ http://qiita.com/taiyop/items/ad912af5a9da5835063b
 
 ありがとうございました！
 
+***
+### 名前([@t_oginogin](https://twitter.com/t_oginogin))
+
+#### テーマ
+ゲノム解析データ処理ジョブ管理
+
+#### 成果物 (GitHubリポジトリやサイトのURL)
+https://github.com/t-oginogin/ngs_teatime
+
+#### 参考にしたWebサイトや書籍
+- https://github.com/t-oginogin/toybox
+- https://github.com/t-oginogin/merge_fasta
+- https://github.com/t-oginogin/awesome_eventes
+- http://railsdoc.com/
+- http://guides.rubyonrails.org/
+- Dash買いました！
+
+#### 写真
+
+#### 参加レポート
+
+#### 感想等
+- とにかく楽しかったです！
+- 思った以上に集中してコード書けました!（一応キリがいいところまで進んだので）
+- 普段話しなかった人と話ができて良かったです!
+- 伊藤さんの奥さんに会えました！
+- 朝のウォーキングとバーベキューを満喫できました！
+- 企画から段取りまでやってもらった伊藤さん、Akiさん、ドライバーの皆さん、そして理解ある皆さんの家族に感謝！
+- もっと他の人の作業を見ておけばよかったと反省、、、（ちょっと集中しすぎてしまいました）
 
 ***
 ↓以下テンプレ
