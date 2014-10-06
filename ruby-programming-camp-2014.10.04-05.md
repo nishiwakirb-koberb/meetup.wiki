@@ -94,7 +94,8 @@ https://github.com/t-oginogin/ngs_teatime
 
 ### 宮崎海斗([@coco_0527](https://twitter.com/coco_0527))
 
-#### raccとrackでWebアプリケーションフレームワークを作る
+#### テーマ
+- raccとrackでWebアプリケーションフレームワークを作る
 
 #### 成果物 (GitHubリポジトリやサイトのURL)
 
