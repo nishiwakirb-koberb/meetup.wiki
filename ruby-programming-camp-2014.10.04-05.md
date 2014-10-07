@@ -116,6 +116,56 @@ raccでの構文解析が理解できてくると面白かったです。スク�
 伊藤さん、Akiさん、来年も楽しみにしています(笑)
 
 ***
+### 寺田 大輔([@aq2bq](https://twitter.com/aq2bq))
+
+#### テーマ
+「RSSリーダー(feedly)の記事を機械学習で自動分類させる」
+
+#### 成果物 (GitHubリポジトリやサイトのURL)
+[https://github.com/aq2bq/tagbot](https://github.com/aq2bq/tagbot)  
+以前から興味のあった機械学習の実践にチャレンジしてみたいと考えてやってみましたが、  
+無念の未完...！
+
+#### 参考にしたWebサイトや書籍
+##### 機械学習関連
+- Wikipedia::単純ベイズ分類器  
+  [http://ja.wikipedia.org/wiki/%E5%8D%98%E7%B4%94%E3%83%99%E3%82%A4%E3%82%BA%E5%88%86%E9%A1%9E%E5%99%A8](http://ja.wikipedia.org/wiki/%E5%8D%98%E7%B4%94%E3%83%99%E3%82%A4%E3%82%BA%E5%88%86%E9%A1%9E%E5%99%A8)
+- GitHub::yoshiori/baby_face(実際に採用したGem)    
+  [https://github.com/yoshiori/baby_face](https://github.com/yoshiori/baby_face)
+- BabyFace という Gem を作りました  
+  [http://yoshiori.github.io/blog/2013/12/09/babyface-gem/](http://yoshiori.github.io/blog/2013/12/09/babyface-gem/)
+- Active ModelとNaive Bayesを仲良くする baby_faceを使ってみた  
+  [http://chezou.wordpress.com/page/3/](http://chezou.wordpress.com/page/3/)  
+  [http://www.slideshare.net/chezou/merone-upload-29446373](http://www.slideshare.net/chezou/merone-upload-29446373)
+
+
+##### feedly関連
+- Feedly APIメモ　- Qiita  
+  [http://qiita.com/kawaz/items/5f03dde3c219bdbffc3b](http://qiita.com/kawaz/items/5f03dde3c219bdbffc3b)
+- The feedly Cloud APIを読んでみる - Qiita  
+  [http://qiita.com/t-sagiri/items/0ea735f1ee8f1c52eab4](http://qiita.com/t-sagiri/items/0ea735f1ee8f1c52eab4)
+- The feedly Cloud API(公式ドキュメント)  
+  [http://developer.feedly.com/](http://developer.feedly.com/)
+- Feedlr - A Ruby interface to Feedly API(実際に採用したGem)  
+  [https://github.com/khelll/feedlr](https://github.com/khelll/feedlr)
+
+
+#### 参加レポート
+後日書けたらいいな...
+
+#### 感想等
+- まとまった開発時間を使って何かをやるというだけでもすごく楽しかった
+- そんないつもより長めの尺での開発中に、伊藤さんを始めとするプロプログラマーの皆さんに質問しながらできるというのはとても贅沢な時間でした
+- 村瀬さんには、機械学習について色々質問させて頂いて、機械学習門外漢の状態から少し理解が進みました
+- 弘野さんには、最後の駆け込みでパニクってしまって相談しまくって混乱を収拾してもらいました
+- どさくさにまぎれて、自分の中の「今さら聞けないシリーズ」がまたいくつか消化されました
+- 明石くんにはいいこと教えてもらったので、これから書く方でもQiitaを活用していく
+- 今回は完成しないまま終わってしまいましたが、収穫がたくさんあったで次のアプローチを検討し、完成させたいと思います
+- ということで機械学習はしばらくマイブームとして、虎視眈々と実践機会を狙っていきます
+- 時間の都合で、成果物は外側しか発表し合えませんでしたが、これから皆さんのレポジトリを拝見していこうと思います
+- 馬への情熱がまた高まった！いつかは騎兵として騎乗プログラミングを！
+
+***
 ↓以下テンプレ
 ### 名前([@twitter](https://twitter.com/))
 
