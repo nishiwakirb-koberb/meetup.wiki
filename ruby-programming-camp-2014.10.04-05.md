@@ -217,6 +217,46 @@ https://github.com/Matsushin/tokyometro-bulletin-board
 - 伊藤さん、Akiさん、それから伊藤さんの奥さんに感謝です。ありがとうございました。
 
 ***
+### 田中義人([@tanaka4410](https://twitter.com/tanaka4410))
+
+#### テーマ
+家の温度可視化+遠隔制御 with Raspberry Pi
+
+- 家の温度を外から監視
+- 家の照明(のかわりにLED)を外から制御
+
+をrubyのみで実現する
+
+#### 成果物 (GitHubリポジトリやサイトのURL)
+Raspberry Pi上のアプリ
+https://github.com/tanaka-yoshi10/orchard
+
+Railsアプリ
+https://github.com/tanaka-yoshi10/orchard
+
+[回路図](https://dl.dropboxusercontent.com/u/2659915/clarke-quay/20141005_mokumoku_%E3%83%96%E3%83%AC%E3%83%83%E3%83%89%E3%83%9C%E3%83%BC%E3%83%89.png)
+
+#### 参考にしたWebサイトや書籍
+[Raspberry Pi〔実用〕入門](http://www.amazon.co.jp/Raspberry-Pi%E3%80%94実用%E3%80%95入門-~手のひらサイズのARM-Linuxコンピュータを満喫-Software/dp/4774158550/ref=tmm_jp_oversized_meta_binding_title_0)
+
+電子回路設計ツール fritzing
+http://fritzing.org
+
+グラフ生成gem lazy_higt_charts
+http://nishio.hateblo.jp/entry/2013/08/24/180112
+
+#### 写真
+
+#### 参加レポート
+
+#### 感想等
+- 最低限の目標は達成できたのでよかったです。今後も継続してバージョンアッブしていこうと思います。
+- Railsでつまづいたときに太陽さんに助けてもらいました。ありがとうございます。お互いに教え合えることができてすごくよかったです。
+- Raspberry Piでみなさんの興味を持ってもらえてよかったです。
+- 天気にも恵まれ、乗馬・バーベキュー最高でした。
+- 伊藤さん、Akiさん、みなさんありがとうございました。
+
+***
 
 ↓以下テンプレ
 ### 名前([@twitter](https://twitter.com/))
