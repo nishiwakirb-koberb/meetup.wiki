@@ -282,6 +282,49 @@ https://github.com/m-taira/elven_sword.git
 
 ***
 
+### pinzolo([@twitter](https://twitter.com/))
+
+#### テーマ
+
+[xinminlabs/synvert](https://github.com/xinminlabs/synvert) を使ったサービスを作る。
+
+1. Github でサインイン
+1. リポジトリとシナリオ（どういう変換をするか）を選択し Submit
+1. synvert 実行後の結果がプルリクされる
+
+#### 成果物 (GitHubリポジトリやサイトのURL)
+
+[pinzolo/fanfare](https://github.com/pinzolo/fanfare)
+サービスなのでそのうち private にするかもしれません。
+
+#### 参考にしたWebサイトや書籍
+
+特に無いですが、[Dependency Update as a Service - Tachikoma.io](http://tachikoma.io/) に影響を受けています。
+
+#### 写真
+
+https://plus.google.com/photos/109081013950691677313/albums/6066899894740057297?authkey=CIKY2LPF5f7zywE
+
+#### 参加レポート
+
+未定
+
+#### 感想等
+
+##### Good
+
+* 楽しかった
+* コストも非常に安くて助かった
+* ある程度動くものが見せられた
+
+##### Bad
+
+* ネットワークが安定しないのが辛かった
+* 下調べが足りず（しておらず）、思ったより進められなかった
+* BBQ のお酒は控えめに
+
+***
+
 ↓以下テンプレ
 ### 名前([@twitter](https://twitter.com/))
 
