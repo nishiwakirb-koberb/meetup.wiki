@@ -335,7 +335,7 @@ https://plus.google.com/photos/109081013950691677313/albums/6066899894740057297?
 『Rubyiest connect』を@yuji_shimodaさんと開発
 
 #### 成果物 (GitHubリポジトリやサイトのURL)
-[下田さんのところを参照下さい](https://github.com/nishiwaki-higashinadarb/meetup/wiki/ruby-programming-camp-2014.10.04-05#%E6%88%90%E6%9E%9C%E7%89%A9-github%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E3%82%84%E3%82%B5%E3%82%A4%E3%83%88%E3%81%AEurl-2)
+[下田さんのところを参照下さい](#%E6%88%90%E6%9E%9C%E7%89%A9-github%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E3%82%84%E3%82%B5%E3%82%A4%E3%83%88%E3%81%AEurl-2)
 
 #### 参考にしたWebサイトや書籍
 同上。
