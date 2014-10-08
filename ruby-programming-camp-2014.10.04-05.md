@@ -294,7 +294,7 @@ https://github.com/m-taira/elven_sword.git
 
 #### 成果物 (GitHubリポジトリやサイトのURL)
 
-[pinzolo/fanfare](https://github.com/pinzolo/fanfare)
+[pinzolo/fanfare](https://github.com/pinzolo/fanfare)  
 サービスなのでそのうち private にするかもしれません。
 
 #### 参考にしたWebサイトや書籍
