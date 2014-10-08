@@ -358,6 +358,39 @@ https://plus.google.com/photos/109081013950691677313/albums/6066899894740057297?
 
 ***
 
+### 小林 功一([@koichi0814](https://twitter.com/koichi0814))
+
+#### テーマ
+- Aipoの新着情報を取得するWebAPIを作る
+- （追加）そのAPIをSwiftで作ったiOSアプリから使ってみる
+
+#### 成果物 (GitHubリポジトリやサイトのURL)
+- https://github.com/Koichi-Kobayashi/AipoReminderApi
+
+#### 参考にしたWebサイトや書籍
+- [Sinatra: README (Japanese)](http://www.sinatrarb.com/intro-ja.html)  
+- [Sinatra+ActiveRecord+MySQLで、簡単APIサーバ構築](http://qiita.com/u1_fukui/items/88c10d4d530ec6fbaaa1)  
+- [【Ruby】Sinatraで、速攻でWebサイトを公開するための環境構築](http://qiita.com/hiroki_y/items/06f5780543bec988d8b7)  
+- [SinatraからActiveRecord 3を使う(1)](http://blog.ruedap.com/2011/04/16/ruby-sinatra-active-record-3-migrate)  
+- [Sinatraをconfig.ruで起動](http://keep-up-with-tech.blogspot.jp/2012/04/sinatraconfigru.html)  
+- [【Rails】ActiveRecord経由せずにsql直接実行する方法がたくさんあるの知らなかった…](http://shirusu-ni-tarazu.hatenablog.jp/entry/2013/02/18/042555)  
+- [ActiveRecordを単体で使うには](http://tsuchikazu.net/active_record_single_use/)  
+
+#### 感想等
+- 楽しかったですね〜。
+- 前回のもくもく会では何も成果が上げられませんでしたが、合宿前からの下調べの甲斐もあって今回は成果を上げる事が出来て良かったです。  
+- Swiftに触れるきっかけが出来て良かったです。成果物は無いんですが・・・
+- 荻さんにはXcodeの使い方を色々教えて頂き非常に助かりました。ありがとうございました。
+- 布団並べて寝るのって高校の修学旅行以来でした。寺田さんが気持ち良さそうに寝ていましたね。  
+- pinzoloさんの名前を知る事が出来ました。  
+- 村瀬さんが自分よりも若かった事に衝撃を受けました。しっかりし過ぎー。  
+- ラズパイ組がマニアックで面白かったです。
+- 伊藤さんの奥さんは写真（伊藤さんのブログだったかな）で見るよりお綺麗でした。BBQの買い出しありがとうございました。  
+- 伊藤さん、Akiさん、メンバーの皆さんありがとうございました。普段なかなか喋れない人と会話出来るのって良いですね。
+- 来年もやりたいですねー。
+
+***
+
 ↓以下テンプレ
 ### 名前([@twitter](https://twitter.com/))
 
