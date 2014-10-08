@@ -282,7 +282,7 @@ https://github.com/m-taira/elven_sword.git
 
 ***
 
-### pinzolo([@twitter](https://twitter.com/))
+### pinzolo([@pinzolo](https://twitter.com/pinzolo))
 
 #### テーマ
 
