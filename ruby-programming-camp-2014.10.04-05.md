@@ -329,6 +329,36 @@ https://plus.google.com/photos/109081013950691677313/albums/6066899894740057297?
 ***
 
 ↓以下テンプレ
+### 弘野([@hilohiro](https://twitter.com/hilohiro/))
+
+#### テーマ
+『Rubyiest connect』を@yuji_shimodaさんと開発
+
+#### 成果物 (GitHubリポジトリやサイトのURL)
+[下田さんのところを参照下さい](https://github.com/nishiwaki-higashinadarb/meetup/wiki/ruby-programming-camp-2014.10.04-05#%E6%88%90%E6%9E%9C%E7%89%A9-github%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E3%82%84%E3%82%B5%E3%82%A4%E3%83%88%E3%81%AEurl-2)
+
+#### 参考にしたWebサイトや書籍
+同上。
+追加は特にありません。
+
+#### 写真
+全天球を整理して上げます。
+
+#### 参加レポート
+書ける気がしない……。
+
+#### 感想等
+- 皆さん2日間お疲れさまでした。  
+  特に下田さん伊藤さんAkiさんいろいろとありがとうございました。
+- 今回は仕事ではほとんど使わないBootstrapでのデザインだったので制約が辛かったけど楽しかった。
+- やっぱり普段使わないPostgreSQLで勝手が違った。
+- processingや機械学習も楽しそうだった。鬼ごっこのプログラムは会社でやったRobocodeを思い出す感じだったので是非書いてみたい。
+- ハード系は分からないのでRaspberry Pi組は見ているのは楽しそうだったけど手を出しづらい…。
+- 次回は自前のネタでもくもくできるようにがんばろう。
+
+***
+
+↓以下テンプレ
 ### 名前([@twitter](https://twitter.com/))
 
 #### テーマ
