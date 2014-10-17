@@ -391,6 +391,14 @@ https://plus.google.com/photos/109081013950691677313/albums/6066899894740057297?
 
 ***
 
+### 伊藤淳一([@jnchito](https://twitter.com/jnchito))
+
+ブログを書いたのでそちらをご覧ください～。
+
+[ブログで追体験する西脇.rb ＆ 神戸.rbのRuby開発合宿](http://blog.jnito.com/entry/2014/10/08/070213)
+
+***
+
 ↓以下テンプレ
 ### 名前([@twitter](https://twitter.com/))
 
