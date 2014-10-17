@@ -389,6 +389,12 @@ https://github.com/onibakidd/active_recordish
 - 次の合宿で、ラズパイ等に興味ある人が多そうだったのでテンションあがった。
 
 ***
+
+### 伊藤淳一([@jnchito](https://twitter.com/jnchito))
+
+（何をやっていたか忘れてしまった・・・。コードを書くこと以外のことをやっていた気がするけど）
+
+***
 ↓以下テンプレ
 ### 名前([@twitter](https://twitter.com/))
 
