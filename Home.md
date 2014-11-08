@@ -2,6 +2,7 @@
 - [[mokumokukai-faq]]
 
 ## 西脇.rb & 東灘.rb 活動記録
+- [[ruby international meetup 2014.10.21]]
 - [[ruby programming camp 2014.10.04 05]]
 - [[mokumoku kai 9th 2014 08 30]]
 - [[Ruby Rails Design Discussion 2014.07.26]]
