@@ -2,7 +2,9 @@
 - [[mokumokukai-faq]]
 
 ## 西脇.rb & 東灘.rb 活動記録
+- [[ruby programming camp 2014.10.04 05]]
 - [[mokumoku kai 9th 2014 08 30]]
+- [[Ruby Rails Design Discussion 2014.07.26]]
 - [[Pair Programming In Action with Shinosaka.rb 2014.6.28]]
 - [[Refactoring Dojo 2014.05.31]]
 - [[Programming Dojo 2014.4.5]]
