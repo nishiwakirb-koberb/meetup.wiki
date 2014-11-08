@@ -2,6 +2,7 @@
 - [[mokumokukai-faq]]
 
 ## 西脇.rb & 東灘.rb 活動記録
+- [[Programming group chase and escape with Ruby Processing 2014.11.08]]
 - [[ruby international meetup 2014.10.21]]
 - [[ruby programming camp 2014.10.04 05]]
 - [[mokumoku kai 9th 2014 08 30]]
