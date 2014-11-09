@@ -66,6 +66,7 @@ git stash,git pull --rebaseなどのgitノウハウを得たことも個人的�
 - git などでお役にたてた局面があったようで、よかった。
 - webサービスにして、pushされたら CIでビルド & ランキング更新とかぜんぜんできそう (=>頑張ってみますw)
 - 懇親会で寺田さんに教えてもらったJubatasを調べてみる。
+
 ***
 
 ### 弘野([@hilohiro](https://twitter.com/hilohiro))
