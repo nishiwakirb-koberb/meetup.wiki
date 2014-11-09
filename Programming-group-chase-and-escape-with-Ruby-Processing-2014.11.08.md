@@ -85,6 +85,17 @@ git stash,git pull --rebaseなどのgitノウハウを得たことも個人的�
 
 ***
 
+### 荻([@t_oginogin](https://twitter.com/t_oginogin))
+
+#### 感想等
+
+- http://kobe.rubyist.co/nnect/が活躍！
+- 原田さんと思ってたら息子さんだったことに驚き！
+- いつもながら告知とか場所取りとかの段取りに感謝！
+- 
+
+***
+
 ↓以下テンプレ
 
 ### 名前([@twitter](https://twitter.com/))
