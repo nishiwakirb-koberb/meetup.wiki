@@ -2,6 +2,7 @@
 - [[mokumokukai-faq]]
 
 ## 西脇.rb & 神戸.rb 活動記録
+- [[2015.01.10 Kobe Rubyist Connect Development]]
 - [[2014.11.08 Programming group chase and escape with Ruby Processing]]
 - [[2014.10.21 ruby international meetup]]
 - [[2014.10.04_05 ruby programming camp]]
