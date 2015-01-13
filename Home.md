@@ -25,4 +25,4 @@
 
 ## その他
 
-- [[How to hold bearbash]]
+- [[How to hold beerbash]]
