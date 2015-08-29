@@ -2,6 +2,7 @@
 - [[mokumokukai-faq]]
 
 ## 西脇.rb & 神戸.rb 活動記録
+- [[2015.08.29 English study for Rubyists]]
 - [[2015.05.16 Test Code Discussion for Rubyists]]
 - [[2015.02.08 Rubyist Connect Hackathon vol.2]]
 - [[2015.01.10 Kobe Rubyist Connect Hackathon]]
