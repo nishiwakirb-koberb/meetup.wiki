@@ -2,6 +2,8 @@
 - [[mokumokukai-faq]]
 
 ## 西脇.rb & 神戸.rb 活動記録
+
+- [[2016.01.09 CSS study for Rubyists]]
 - [[2015.10.10_11 Ruby programming camp 2015]]
 - [[2015.08.29 English study for Rubyists]]
 - [[2015.05.16 Test Code Discussion for Rubyists]]
