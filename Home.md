@@ -3,6 +3,7 @@
 
 ## 西脇.rb & 神戸.rb 活動記録
 
+- [[2017.01.07 TDD x OOP Meetup]]
 - [[2016.10.01_02 Ruby programming camp 2016]]
 - [[2016.06.4 Juku Rails app hackathon]]
 - [[2016.03.19 SQL study for Rails programmers]]
