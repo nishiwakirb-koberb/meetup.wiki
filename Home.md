@@ -3,6 +3,8 @@
 
 ## 西脇.rb & 神戸.rb 活動記録
 
+- [[2017.07.22 React Redux TDD Hands On with Shinosaka.rb]]
+- [[2017.04.15 React Hands On with Shinosaka.rb]]
 - [[2017.01.07 TDD x OOP Meetup]]
 - [[2016.10.01_02 Ruby programming camp 2016]]
 - [[2016.06.4 Juku Rails app hackathon]]
