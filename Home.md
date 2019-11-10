@@ -3,6 +3,7 @@
 
 ## 西脇.rb & 神戸.rb 活動記録
 
+- [[2019.11.9_10-Ruby-programming-camp-2019]]
 - [[2018.11.10_11-Ruby-programming-camp-2018]]
 - [[2017.11.11_12-Ruby-programming-camp-2017]]
 - [[2017.07.22 React Redux TDD Hands On with Shinosaka.rb]]
